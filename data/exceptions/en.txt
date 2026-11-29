@@ -1,0 +1,22 @@
+# Words the source lists have as slang that are far more often a name or an ordinary word.
+# They are left out of dist/profanity_levels.csv and listed in dist/exceptions.csv, so a
+# project that wants them can add them back. One per line; text after "#" is the reason.
+abbie        # a name
+bates        # a name
+booty        # treasure, a car boot; mild at most
+breasts      # anatomy, cookery
+buttermilk   # food
+crow         # a bird
+crows        # birds
+dix          # a name (and French for ten)
+finger       # ordinary word
+forked       # ordinary word
+hustler      # ordinary word, a magazine title
+nuggets      # food
+octopussy    # a film title
+peter        # a name
+sack         # ordinary word
+sheet        # ordinary word
+spanking     # "spanking new"
+swine        # an animal
+tart         # food

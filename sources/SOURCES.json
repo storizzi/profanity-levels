@@ -1,0 +1,30 @@
+{
+  "surge-ai": {
+    "name": "Surge AI profanity list",
+    "original": "https://github.com/surge-ai/profanity (no longer public)",
+    "copy": "https://github.com/mod-tc/profanity",
+    "commit": "db99278fc4c2e5238a4285558fb072cc21420e04",
+    "files": ["profanity_en.csv"],
+    "licence": "MIT",
+    "copyright": "Copyright (c) 2021 Surge AI",
+    "notes": "1,598 English terms, each rated Mild / Strong / Severe by five Surge AI labellers, with up to three categories. The copy at mod-tc keeps Surge's full commit history."
+  },
+  "dsojevic": {
+    "name": "dsojevic/profanity-list",
+    "original": "https://github.com/dsojevic/profanity-list",
+    "commit": "c27924319aa9bd6f917e3782b4f4b6604a50b652",
+    "files": ["en.json"],
+    "licence": "MIT",
+    "copyright": "Copyright (c) 2021 David Sojevic",
+    "notes": "434 English entries with spelling variants, tags and substring exceptions. Most entries were given severity 3 (Strong) as a starting point rather than a real rating, so 3 counts here as a default, not a rating."
+  },
+  "ldnoobw": {
+    "name": "List of Dirty, Naughty, Obscene, and Otherwise Bad Words",
+    "original": "https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words",
+    "commit": "5faf2ba42d7b1c0977169ec3611df25a3c08eb13",
+    "files": ["ar", "cs", "da", "de", "en", "eo", "es", "fa", "fi", "fil", "fr", "fr-CA-u-sd-caqc", "hi", "hu", "it", "ja", "kab", "ko", "nl", "no", "pl", "pt", "ru", "sv", "th", "tlh", "tr", "zh"],
+    "licence": "CC-BY-4.0",
+    "copyright": "Shutterstock and the LDNOOBW contributors",
+    "notes": "Words in 28 languages, one per line, with no ratings or categories."
+  }
+}

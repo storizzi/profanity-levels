@@ -1,0 +1,226 @@
+{
+  "version": "0.1.0",
+  "terms": 4631,
+  "rating": {
+    "rated": 1742,
+    "default": 534,
+    "none": 2355
+  },
+  "languages": {
+    "ar": {
+      "terms": 38,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 38
+    },
+    "cs": {
+      "terms": 41,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 41
+    },
+    "da": {
+      "terms": 20,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 20
+    },
+    "de": {
+      "terms": 66,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 66
+    },
+    "en": {
+      "terms": 2371,
+      "mild": 499,
+      "strong": 1242,
+      "severe": 535,
+      "unrated": 95
+    },
+    "eo": {
+      "terms": 37,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 37
+    },
+    "es": {
+      "terms": 68,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 68
+    },
+    "fa": {
+      "terms": 45,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 45
+    },
+    "fi": {
+      "terms": 130,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 130
+    },
+    "fil": {
+      "terms": 13,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 13
+    },
+    "fr": {
+      "terms": 91,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 91
+    },
+    "fr-CA": {
+      "terms": 7,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 7
+    },
+    "hi": {
+      "terms": 119,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 119
+    },
+    "hu": {
+      "terms": 96,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 96
+    },
+    "it": {
+      "terms": 168,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 168
+    },
+    "ja": {
+      "terms": 180,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 180
+    },
+    "kab": {
+      "terms": 21,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 21
+    },
+    "ko": {
+      "terms": 72,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 72
+    },
+    "nl": {
+      "terms": 190,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 190
+    },
+    "no": {
+      "terms": 40,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 40
+    },
+    "pl": {
+      "terms": 54,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 54
+    },
+    "pt": {
+      "terms": 76,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 76
+    },
+    "ru": {
+      "terms": 151,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 151
+    },
+    "sv": {
+      "terms": 43,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 43
+    },
+    "th": {
+      "terms": 31,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 31
+    },
+    "tlh": {
+      "terms": 3,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 3
+    },
+    "tr": {
+      "terms": 142,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 142
+    },
+    "zh": {
+      "terms": 318,
+      "mild": 0,
+      "strong": 0,
+      "severe": 0,
+      "unrated": 318
+    }
+  },
+  "sources": {
+    "surge-ai": {
+      "commit": "db99278fc4c2e5238a4285558fb072cc21420e04",
+      "licence": "MIT"
+    },
+    "dsojevic": {
+      "commit": "c27924319aa9bd6f917e3782b4f4b6604a50b652",
+      "licence": "MIT"
+    },
+    "ldnoobw": {
+      "commit": "5faf2ba42d7b1c0977169ec3611df25a3c08eb13",
+      "licence": "CC-BY-4.0"
+    }
+  },
+  "sha256": {
+    "exceptions.csv": "10f47b236eb22e94c0053b54e75fe0980ebde1331ed3227c24849021b4dbdc6a",
+    "profanity_levels.csv": "a1c29a56525e3cd378a8c97cb2d1874264f42cab5758b17d6a711b7314a64264",
+    "substring_exceptions.csv": "536333026d19805789c611395d277dd91e4099f9cf5d819ac0f1cf9862984424"
+  }
+}

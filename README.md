@@ -65,7 +65,8 @@ It is used by [FunHoard](https://funhoard.com)'s language scanner.
 - A new source, or a newer commit of one: put its files under `sources/<name>/`, name the commit in
   `sources/SOURCES.json`, and read it in `build.py`.
 
-New words: [docs/SOURCES-TO-WATCH.md](docs/SOURCES-TO-WATCH.md) lists the vetted sources to
+New words: `python3 check.py --cache <dir> --out candidates.json` reads Kaikki's extract of
+Wiktionary and lists attested words the list lacks (never changing it). [docs/SOURCES-TO-WATCH.md](docs/SOURCES-TO-WATCH.md) lists the vetted sources to
 watch in each language, and [docs/CHECKING.md](docs/CHECKING.md) is the monthly check (it proposes, a
 person decides; crowd-written and joke sites never count).
 
@@ -81,10 +82,13 @@ unrated words and for languages other than English.
 
 ## Licence
 
-- The lists (`dist/`, `data/` and the LDNOOBW files) are under
-  [CC BY 4.0](LICENSE-DATA), as LDNOOBW requires of what is made from it. Credit
-  *profanity-levels, built from Surge AI's profanity list (MIT), dsojevic/profanity-list (MIT) and
-  LDNOOBW (CC BY 4.0)*.
-- The code (`build.py`, `tests/`) is [MIT](LICENSE).
-- Surge AI's and dsojevic's files keep their MIT licences ([`sources/surge-ai/LICENSE`](sources/surge-ai/LICENSE),
-  [`sources/dsojevic/LICENSE`](sources/dsojevic/LICENSE)).
+- The lists (`dist/`, `data/`) are under [CC BY-SA 4.0](LICENSE-DATA) (since 0.2.0; 0.1.0 was CC BY
+  4.0), so words found through ShareAlike sources such as Wiktionary, JMdict, CC-CEDICT and
+  OpenThesaurus can be added. Credit *profanity-levels, built from Surge AI's profanity list
+  (MIT), dsojevic/profanity-list (MIT), LDNOOBW (CC BY 4.0) and the sources named in each
+  added word's note*, and share changes to the list under the same licence. Software that only
+  reads the list is not affected.
+- The code (`build.py`, `check.py`, `tests/`) is [MIT](LICENSE).
+- The source files keep their own licences: Surge AI's and dsojevic's MIT
+  ([`sources/surge-ai/LICENSE`](sources/surge-ai/LICENSE), [`sources/dsojevic/LICENSE`](sources/dsojevic/LICENSE)),
+  LDNOOBW's CC BY 4.0 ([`sources/ldnoobw/LICENSE`](sources/ldnoobw/LICENSE)).

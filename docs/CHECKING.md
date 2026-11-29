@@ -74,5 +74,4 @@ The branch `check/<yyyy-mm-dd>` holds:
     "to research" list.
 
 Run `python3 build.py` and the tests before opening the pull request. The licence rules in
-SOURCES-TO-WATCH.md apply: until the list's licence allows CC BY-SA sources, a proposal from one
-records the person's own evidence, not the source's wording.
+SOURCES-TO-WATCH.md apply: never take a word from a source marked "never copy".

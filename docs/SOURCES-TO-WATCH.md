@@ -16,17 +16,15 @@ attestation rules (CFI, Requests for Verification / Deletion) · **A** academic,
 
 ## Licences: read first
 
-The combined list (`dist/`, `data/`) is **CC BY 4.0**. Most of the good machine-readable
-sources are **CC BY-SA**: Wiktionary / Kaikki, CC-CEDICT, JMdict, Urimalsaem, Toxicity-200 and
-OpenThesaurus (whose alternative licence, LGPL, is copyleft too). Until the list's licence
-is decided (below), a CC BY-SA source is a **hint**. A person adds the word on their own
-evidence and records that evidence in the note, not the source's label text.
+The combined list (`dist/`, `data/`) is **CC BY-SA 4.0** (from 0.2.0), so words found through
+the ShareAlike sources (Wiktionary / Kaikki, CC-CEDICT, JMdict, Urimalsaem, Toxicity-200,
+OpenThesaurus under its CC BY-SA option) can be added, with the source named in the word's note.
+CC BY sources (Ordbøkene.no, SAOL 15, LDNOOBW) and MIT ones are compatible too.
 
-- **Compatible with CC BY now:** Ordbøkene.no (CC BY 4.0), SAOL 15 headwords (CC BY 4.0) and
-  the existing MIT lists. Kotus is probably compatible (unconfirmed).
 - **Never copy:** HurtLex (NC), Korean UnSmile (NC-ND), BAN-PL (research only) and Namu Wiki
   (NC). The same goes for every proprietary dictionary and NGO site (ADL, RAE, Priberam, DWDS,
-  Usito, TDK, Green's, Cambridge, Merriam-Webster, Dictionary.com): read them by hand at most.
+  Usito, TDK, Green's, Cambridge, Merriam-Webster, Dictionary.com): read them by hand at most,
+  and add a word only with a vetted source of its own.
 - **Ofcom's reuse terms are unconfirmed.** Cite its rating in a note; don't copy its tables.
 
 ## Across languages

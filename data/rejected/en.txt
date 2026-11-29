@@ -1,0 +1,1 @@
+# Words a reviewer turned down: never proposed again. One per line; reason after "#".

@@ -65,6 +65,10 @@ It is used by [FunHoard](https://funhoard.com)'s language scanner.
 - A new source, or a newer commit of one: put its files under `sources/<name>/`, name the commit in
   `sources/SOURCES.json`, and read it in `build.py`.
 
+New words: [docs/SOURCES-TO-WATCH.md](docs/SOURCES-TO-WATCH.md) lists the vetted sources to
+watch in each language, and [docs/CHECKING.md](docs/CHECKING.md) is the monthly check (it proposes, a
+person decides; crowd-written and joke sites never count).
+
 Then run:
 
 ```sh

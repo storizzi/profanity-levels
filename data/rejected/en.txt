@@ -1,1 +1,5 @@
 # Words a reviewer turned down: never proposed again. One per line; reason after "#".
+commit die   # not_bad_language: A euphemism for suicide is not inherently profanity or a slur; the supplied use is self-directed rather than abusive. (rejected by check)
+compromise to a permanent end  # not_bad_language: A euphemism for killing or destruction does not itself constitute profanity or a slur. (rejected by check)
+friend of bluey  # not_bad_language: A discreet community self-description is not inherently profanity or abuse, and its supplied sense also includes nonsexual age regression. (rejected by check)
+cornography  # not_bad_language: A euphemistic spelling of pornography names sexual material but is not itself established as profanity or a slur by the supplied evidence. (rejected by check)

@@ -20,3 +20,4 @@ sheet        # ordinary word
 spanking     # "spanking new"
 swine        # an animal
 tart         # food
+they/them    # Ordinary pronoun notation predominates over derogatory nominal use, and the supplied quotation uses it descriptively. (proposed by check)

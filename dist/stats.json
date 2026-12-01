@@ -1,8 +1,8 @@
 {
   "version": "0.2.0",
-  "terms": 4631,
+  "terms": 4699,
   "rating": {
-    "rated": 1742,
+    "rated": 1810,
     "default": 534,
     "none": 2355
   },
@@ -29,17 +29,17 @@
       "unrated": 20
     },
     "de": {
-      "terms": 66,
+      "terms": 67,
       "mild": 0,
-      "strong": 0,
+      "strong": 1,
       "severe": 0,
       "unrated": 66
     },
     "en": {
-      "terms": 2371,
-      "mild": 499,
-      "strong": 1242,
-      "severe": 535,
+      "terms": 2425,
+      "mild": 501,
+      "strong": 1257,
+      "severe": 572,
       "unrated": 95
     },
     "eo": {
@@ -50,9 +50,9 @@
       "unrated": 37
     },
     "es": {
-      "terms": 68,
+      "terms": 69,
       "mild": 0,
-      "strong": 0,
+      "strong": 1,
       "severe": 0,
       "unrated": 68
     },
@@ -155,17 +155,17 @@
       "unrated": 54
     },
     "pt": {
-      "terms": 76,
+      "terms": 77,
       "mild": 0,
       "strong": 0,
-      "severe": 0,
+      "severe": 1,
       "unrated": 76
     },
     "ru": {
-      "terms": 151,
+      "terms": 152,
       "mild": 0,
       "strong": 0,
-      "severe": 0,
+      "severe": 1,
       "unrated": 151
     },
     "sv": {
@@ -190,17 +190,17 @@
       "unrated": 3
     },
     "tr": {
-      "terms": 142,
+      "terms": 151,
       "mild": 0,
-      "strong": 0,
-      "severe": 0,
+      "strong": 5,
+      "severe": 4,
       "unrated": 142
     },
     "zh": {
-      "terms": 318,
+      "terms": 319,
       "mild": 0,
       "strong": 0,
-      "severe": 0,
+      "severe": 1,
       "unrated": 318
     }
   },
@@ -219,8 +219,8 @@
     }
   },
   "sha256": {
-    "exceptions.csv": "10f47b236eb22e94c0053b54e75fe0980ebde1331ed3227c24849021b4dbdc6a",
-    "profanity_levels.csv": "a1c29a56525e3cd378a8c97cb2d1874264f42cab5758b17d6a711b7314a64264",
+    "exceptions.csv": "5d9dfe050a2030357d0231b2bbbc7df3ebce61421476baa974c3bc8dd4967d30",
+    "profanity_levels.csv": "f28aa2b8517b1c26d454ca2ccb60ff0d16bae8693b97dbd738b5cb709cdf893d",
     "substring_exceptions.csv": "536333026d19805789c611395d277dd91e4099f9cf5d819ac0f1cf9862984424"
   }
 }

@@ -1,0 +1,2 @@
+卸載qq         # not_bad_language: The supplied sense is a euphemism for a surgical procedure, with no evidence that the expression itself is profanity or a slur. (rejected by check)
+科學上網         # not_bad_language: A euphemism for circumventing internet censorship is not profanity, a sexual expression or a slur. (rejected by check)

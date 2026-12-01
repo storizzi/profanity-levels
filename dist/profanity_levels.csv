@@ -98,6 +98,7 @@ da,røvhul,røvhul,,none,,ldnoobw
 da,røvskæg,røvskæg,,none,,ldnoobw
 da,røvspræke,røvspræke,,none,,ldnoobw
 da,shit,shit,,none,,ldnoobw
+de,abfucken,abfucken,strong,rated,general;insult,override
 de,analritter,analritter,,none,,ldnoobw
 de,arsch,arsch,,none,,ldnoobw
 de,arschficker,arschficker,,none,,ldnoobw
@@ -198,6 +199,7 @@ en,alabama tuna melt,alabama-tuna-melt,strong,default,sexual,dsojevic:strong*
 en,alaskan pipeline,alaskan-pipeline,strong,default,sexual,dsojevic:strong*;ldnoobw
 en,algophile,algophilia,strong,default,sexual,dsojevic:strong*
 en,algophilia,algophilia,strong,default,sexual,dsojevic:strong*
+en,amerifat,amerifat,severe,rated,appearance;insult;slur,override
 en,anal,anal,mild,rated,sexual,surge-ai:mild;dsojevic:mild;ldnoobw
 en,anal assassin,anal-assassin,strong,default,orientation,dsojevic:strong*
 en,anal astronaut,anal-astronaut,strong,default,orientation,dsojevic:strong*
@@ -335,6 +337,7 @@ en,bangbus,bangbus,strong,default,sexual,dsojevic:strong*;ldnoobw
 en,bareback,bareback,strong,default,sexual,dsojevic:strong*;ldnoobw
 en,barely legal,barely-legal,severe,rated,sexual,dsojevic:severe;ldnoobw
 en,barenaked,barenaked,,none,,ldnoobw
+en,basketball american,basketball american,severe,rated,insult;slur,override
 en,bassturd,bastard,mild,rated,insult,surge-ai:mild
 en,bastard,bastard,mild,rated,insult,surge-ai:mild;ldnoobw
 en,bastardish,bastard,mild,rated,insult,surge-ai:mild
@@ -454,6 +457,7 @@ en,booty buffer,booty-buffer,strong,default,orientation,dsojevic:strong*
 en,booty call,booty-call,strong,default,sexual,dsojevic:strong*;ldnoobw
 en,booty-buffer,booty-buffer,strong,default,orientation,dsojevic:strong*
 en,boston george,boston-george,strong,default,sexual,dsojevic:strong*
+en,branigger,branigger,severe,rated,insult;political;slur,override
 en,breasticles,breast,mild,rated,sexual,surge-ai:mild
 en,brown piper,brown-piper,strong,default,orientation,dsojevic:strong*
 en,brown shower,brown-shower,strong,default,sexual,dsojevic:strong*
@@ -503,6 +507,7 @@ en,bumrider,butt-rider,strong,default,orientation,dsojevic:strong*
 en,bumrobber,butt-robber,strong,default,orientation,dsojevic:strong*
 en,bung hole,bung,mild,rated,sexual,surge-ai:mild;ldnoobw
 en,bunghole,bunghole,,none,,ldnoobw
+en,"burn the coal, pay the toll","burn the coal, pay the toll",severe,rated,insult;sexual;slur,override
 en,busty,busty,,none,,ldnoobw
 en,butt,butt,,none,,ldnoobw
 en,butt boy,butt-boy,strong,default,orientation,dsojevic:strong*
@@ -799,7 +804,13 @@ en,deep-throat,deep-throat,strong,default,sexual,dsojevic:strong*
 en,deepthroat,deep-throat,strong,default,sexual,dsojevic:strong*;ldnoobw
 en,dendrophile,dendrophilia,strong,default,sexual,dsojevic:strong*
 en,dendrophilia,dendrophilia,strong,default,sexual,dsojevic:strong*;ldnoobw
+en,detroon,detroon,severe,rated,insult;slur,override
 en,di*ck,dick,mild,rated,sexual,dsojevic:mild
+en,diapercuck,diapercuck,severe,rated,sexual,override
+en,diaperfag,diaperfag,severe,rated,orientation;sexual;slur,override
+en,diapergasm,diapergasm,severe,rated,sexual,override
+en,diapersex,diapersex,severe,rated,sexual,override
+en,diaperslut,diaperslut,severe,rated,sexual,override
 en,dick,dick,,none,,ldnoobw
 en,dick breath,dick,strong,rated,sexual,surge-ai:strong
 en,dick face,dick,strong,rated,sexual,surge-ai:strong
@@ -816,6 +827,7 @@ en,dick-girl,dickgirl,strong,default,orientation,dsojevic:strong*
 en,dick-gobbler,dick,strong,rated,sexual,surge-ai:strong
 en,dick-head,dick,strong,rated,sexual,surge-ai:strong
 en,dickface,dick,strong,rated,sexual,surge-ai:strong
+en,dickflation,dickflation,severe,rated,sexual,override
 en,dickfucker,dick,severe,rated,orientation;sexual,surge-ai:severe
 en,dickgirl,dickgirl,strong,default,orientation,dsojevic:strong*
 en,dickhead,dick,strong,rated,sexual,surge-ai:strong
@@ -902,8 +914,10 @@ en,douche,douche,mild,rated,sexual,surge-ai:mild
 en,douche bag,douche,mild,rated,bodily;insult,surge-ai:mild
 en,douche canoe,douche,mild,rated,bodily;sexual,surge-ai:mild
 en,douchebag,douche,mild,rated,bodily;sexual,surge-ai:mild
+en,douchebaggery,douchebaggery,strong,rated,insult,override
 en,dp action,double-penetration,strong,default,sexual,dsojevic:strong*;ldnoobw
 en,dry hump,dry-hump,strong,default,sexual,dsojevic:strong*;ldnoobw
+en,drybeating,drybeating,severe,rated,sexual,override
 en,dumasses,ass,mild,rated,disability;sexual,surge-ai:mild
 en,dumb bastard,bastard,mild,rated,disability;insult,surge-ai:mild
 en,dumb fucker,fuck,strong,rated,disability;sexual,surge-ai:strong
@@ -938,12 +952,14 @@ en,electroplay,electro-play,strong,default,sexual,dsojevic:strong*
 en,emetophile,emetophilia,strong,default,sexual,dsojevic:strong*
 en,emetophilia,emetophilia,strong,default,sexual,dsojevic:strong*
 en,enby,enby,strong,default,orientation,dsojevic:strong*
+en,enshittification,enshittification,strong,rated,general,override
 en,erectoplasm,erectoplasm,strong,rated,bodily,surge-ai:strong
 en,erotic,erotic,,none,,ldnoobw
 en,erotism,erotism,,none,,ldnoobw
 en,escort,escort,,none,,ldnoobw
 en,eskimo trebuchet,eskimo-trebuchet,strong,default,sexual,dsojevic:strong*
 en,eunuch,eunuch,,none,,ldnoobw
+en,everystein singleberg timeowitz,everystein singleberg timeowitz,severe,rated,religious;slur,override
 en,eye-tie,eyetie,mild,rated,slur,dsojevic:mild
 en,eyetie,eyetie,mild,rated,slur,dsojevic:mild
 en,f'ed,fuck,strong,rated,sexual,surge-ai:strong
@@ -1094,6 +1110,7 @@ en,fuck face,fuck,strong,rated,sexual,surge-ai:strong
 en,fuck faces,fuck,strong,rated,insult;sexual,surge-ai:strong
 en,fuck goblin,fuck,strong,rated,insult;sexual,surge-ai:strong
 en,fuck head,fuck,strong,rated,sexual,surge-ai:strong
+en,fuck it up,fuck it up,strong,rated,general,override
 en,fuck off,fuck,strong,rated,insult;sexual,surge-ai:strong
 en,fuck up,fuck,strong,rated,insult;sexual,surge-ai:strong
 en,fuck y0u,fuck,strong,rated,insult;sexual,surge-ai:strong
@@ -1233,6 +1250,7 @@ en,gerontophile,gerontophilia,strong,default,sexual,dsojevic:strong*
 en,gerontophilia,gerontophilia,strong,default,sexual,dsojevic:strong*
 en,get fucked,fuck,strong,rated,sexual,surge-ai:strong
 en,giant cock,adjective-cock,strong,default,sexual,dsojevic:strong*;ldnoobw
+en,gimmigrant,gimmigrant,severe,rated,insult;slur,override
 en,gin jockey,gin jockey,strong,rated,sexual;slur,surge-ai:strong;dsojevic:mild
 en,gin jocky,gin-jockey,mild,rated,slur,dsojevic:mild
 en,girl on,girl on,,none,,ldnoobw
@@ -1241,6 +1259,9 @@ en,girlieboy,girlyboy,mild,rated,orientation,surge-ai:mild
 en,girls gone wild,girls gone wild,,none,,ldnoobw
 en,girly bits,girly bits,mild,rated,sexual,surge-ai:mild
 en,girlyboy,girlyboy,mild,rated,orientation,surge-ai:mild
+en,give head,give head,severe,rated,sexual,override
+en,give zero fucks,give zero fucks,strong,rated,general,override
+en,globetard,globetard,severe,rated,disability;insult,override
 en,go fuck yourself,fuck,severe,rated,insult;sexual,surge-ai:severe
 en,go to hell,hell,mild,rated,insult;religious,surge-ai:mild
 en,go-kun,gokkun,strong,default,sexual,dsojevic:strong*
@@ -1279,6 +1300,10 @@ en,gooks,gook,strong,default,slur,dsojevic:strong*
 en,gooky,gook,strong,default,slur,dsojevic:strong*
 en,goregasm,goregasm,severe,rated,sexual,dsojevic:severe;ldnoobw
 en,gowl,gowl,strong,rated,insult,surge-ai:strong
+en,goybuck,goybuck,severe,rated,religious,override
+en,goynip,goynip,severe,rated,insult;religious,override
+en,goyslop,goyslop,severe,rated,insult;religious,override
+en,goytard,goytard,severe,rated,disability;insult;religious;slur,override
 en,gray queen,grey-queen,strong,default,orientation,dsojevic:strong*
 en,greaseball,greaseball,mild,rated,slur,dsojevic:mild
 en,greaser,greaser,mild,rated,slur,surge-ai:mild
@@ -1369,6 +1394,7 @@ en,jailbait,jailbait,severe,rated,sexual,surge-ai:mild;dsojevic:severe;ldnoobw
 en,jap,jap,severe,rated,slur,surge-ai:severe;dsojevic:mild
 en,je*su*s,jesus,mild,rated,religious,dsojevic:mild
 en,je*su*s chri*st,jesus-christ,mild,rated,religious,dsojevic:mild
+en,jeet,jeet,severe,rated,insult;slur,override
 en,jelly donut,jelly-donut,strong,default,sexual,dsojevic:strong*;ldnoobw
 en,jerk mate,jerkmate,strong,default,sexual,dsojevic:strong*
 en,jerk off,jerk off,mild,rated,sexual,surge-ai:mild;dsojevic:mild;ldnoobw
@@ -1413,6 +1439,7 @@ en,jizzsacks,jizz,strong,rated,sexual,surge-ai:strong
 en,jizzstain,jizz,severe,rated,bodily,surge-ai:severe
 en,jizzy,jizz,strong,rated,bodily,surge-ai:strong
 en,juggs,juggs,strong,default,sexual,dsojevic:strong*;ldnoobw
+en,jungle asian,jungle asian,severe,rated,insult;slur,override
 en,jungle bunny,jungle-bunny,mild,rated,slur,dsojevic:mild
 en,junglebunny,jungle-bunny,mild,rated,slur,dsojevic:mild
 en,k!k3,kike,severe,rated,slur,surge-ai:severe
@@ -1471,6 +1498,7 @@ en,knobjockies,knob,strong,rated,orientation;sexual,surge-ai:strong
 en,knobjocky,knob,strong,rated,orientation;sexual,surge-ai:strong
 en,knobjokey,knob,severe,rated,orientation,surge-ai:severe
 en,knobjokeys,knob,strong,rated,sexual,surge-ai:strong
+en,knucklefuck,knucklefuck,strong,rated,insult,override
 en,kraut,kraut,mild,rated,slur,dsojevic:mild
 en,krauts,kraut,mild,rated,slur,dsojevic:mild
 en,ku kluxer,ku kluxer,severe,rated,slur,surge-ai:severe
@@ -1513,6 +1541,7 @@ en,limp-wristed,limp-wristed,strong,default,orientation,dsojevic:strong*
 en,literotica,literotica,strong,default,sexual,dsojevic:strong*
 en,livesex,livesex,,none,,ldnoobw
 en,lolita,lolita,,none,,ldnoobw
+en,loonixtard,loonixtard,severe,rated,disability;insult,override
 en,loose woman,loose,mild,rated,orientation,surge-ai:mild
 en,lovemaking,lovemaking,strong,default,sexual,dsojevic:strong*;ldnoobw
 en,m0f0,motherfucker,strong,rated,insult;sexual,surge-ai:strong
@@ -1558,6 +1587,7 @@ en,meat-sword,meat,mild,rated,sexual,surge-ai:mild
 en,meatspin,meatspin,severe,rated,shock,dsojevic:severe
 en,mecha fag,faggot,severe,rated,orientation,surge-ai:severe
 en,mega fag,faggot,severe,rated,orientation,surge-ai:severe
+en,melon muncher,melon muncher,severe,rated,insult;slur,override
 en,menage a trois,menage-a-trois,strong,default,sexual,dsojevic:strong*;ldnoobw
 en,menage-a-trois,menage-a-trois,strong,default,sexual,dsojevic:strong*
 en,menages a trois,menage-a-trois,strong,default,sexual,dsojevic:strong*
@@ -1681,6 +1711,7 @@ en,mr. hands,mr-hands,severe,rated,shock,dsojevic:severe
 en,mrhands,mr-hands,severe,rated,shock,dsojevic:severe
 en,mtherfuker,motherfucker,severe,rated,sexual,surge-ai:severe
 en,mthrfcker,motherfucker,severe,rated,sexual,surge-ai:severe
+en,mud butt,mud butt,strong,rated,bodily;insult,override
 en,muddafukkas,motherfucker,severe,rated,insult;sexual,surge-ai:severe
 en,mudderfuk,motherfucker,strong,rated,insult;sexual,surge-ai:strong
 en,mudderfukker,motherfucker,severe,rated,sexual,surge-ai:severe
@@ -2003,6 +2034,7 @@ en,pricks,prick,mild,rated,sexual,surge-ai:mild
 en,prince albert piercing,prince-albert-piercing,strong,default,sexual,dsojevic:strong*;ldnoobw
 en,proctophile,proctophilia,strong,default,sexual,dsojevic:strong*
 en,proctophilia,proctophilia,strong,default,sexual,dsojevic:strong*
+en,promptard,promptard,severe,rated,disability;insult,override
 en,pthc,pthc,,none,,ldnoobw
 en,pu$sy,pussy,strong,rated,sexual,surge-ai:strong
 en,pu*na*ni,punani,strong,default,sexual,dsojevic:strong*
@@ -2062,6 +2094,7 @@ en,rectum,rectum,mild,rated,sexual,surge-ai:mild;dsojevic:mild;ldnoobw
 en,redskin,redskin,strong,rated,slur,surge-ai:strong
 en,retard,retard,severe,rated,disability;general,surge-ai:severe;dsojevic:mild
 en,retarded,retard,mild,rated,general,dsojevic:mild
+en,retardmaxx,retardmaxx,severe,rated,disability,override
 en,retardo,retard,severe,rated,disability,surge-ai:severe
 en,retardotron,retard,strong,rated,disability,surge-ai:strong
 en,reverse cowgirl,reverse-cowgirl,strong,default,sexual,dsojevic:strong*;ldnoobw
@@ -2101,11 +2134,13 @@ en,scatophile,scatophilia,strong,default,sexual,dsojevic:strong*
 en,scatophilia,scatophilia,strong,default,sexual,dsojevic:strong*
 en,schlong,schlong,mild,rated,sexual,surge-ai:mild;dsojevic:strong*;ldnoobw
 en,scissoring,scissoring,strong,default,sexual,dsojevic:strong*;ldnoobw
+en,scumbag,scumbag,strong,rated,insult,override
 en,scumfuck,fuck,severe,rated,insult;sexual,surge-ai:severe
 en,scumfucker,fuck,severe,rated,insult;sexual,surge-ai:severe
 en,scumfvck,fuck,strong,rated,insult;sexual,surge-ai:strong
 en,scummy,scum,mild,rated,insult,surge-ai:mild
 en,scut,scut,mild,rated,insult,surge-ai:mild
+en,seagger,seagger,severe,rated,insult;slur,override
 en,semen,semen,mild,rated,sexual,dsojevic:mild;ldnoobw
 en,seplophile,seplophilia,strong,default,sexual,dsojevic:strong*
 en,seplophilia,seplophilia,strong,default,sexual,dsojevic:strong*
@@ -2167,6 +2202,7 @@ en,shit fuck,fuck,strong,rated,bodily;insult,surge-ai:strong
 en,shit fucker,fuck,severe,rated,bodily;sexual,surge-ai:severe
 en,shit head,shit,strong,rated,bodily;general,surge-ai:strong;dsojevic:strong*
 en,shit licker,shit,strong,rated,bodily;sexual,surge-ai:strong
+en,shit out of luck,shit out of luck,strong,rated,general,override
 en,shit stain,shit,strong,rated,bodily,surge-ai:strong
 en,shit-arse,shit,strong,rated,sexual,surge-ai:strong
 en,shit-ass,shit,strong,rated,bodily,surge-ai:strong
@@ -2174,6 +2210,7 @@ en,shit-bandit,shit,strong,rated,bodily;insult,surge-ai:strong
 en,shit-fucker,fuck,severe,rated,bodily;sexual,surge-ai:severe
 en,shit-stuffers,shit,strong,rated,bodily;sexual,surge-ai:strong
 en,shit3,shit,mild,rated,bodily,surge-ai:mild
+en,shitaly,shitaly,severe,rated,insult,override
 en,shitass,shit,strong,rated,bodily;sexual,surge-ai:strong
 en,shitasses,shit,strong,rated,bodily;sexual,surge-ai:strong
 en,shitassfucker,fuck,severe,rated,bodily;sexual,surge-ai:severe
@@ -2183,6 +2220,7 @@ en,shitbird,shit,strong,rated,bodily,surge-ai:strong
 en,shitblimp,shit,strong,rated,appearance;bodily,surge-ai:strong;ldnoobw
 en,shitblimps,shit,strong,rated,appearance;bodily,surge-ai:strong
 en,shitbrain,shit,strong,rated,bodily,surge-ai:strong
+en,shitco,shitco,strong,rated,general,override
 en,shitd1ck,shit,strong,rated,bodily;sexual,surge-ai:strong
 en,shitdick,shit,strong,rated,bodily;sexual,surge-ai:strong
 en,shitdicks,shit,strong,rated,bodily;sexual,surge-ai:strong
@@ -2203,6 +2241,7 @@ en,shitfacefuck,fuck,severe,rated,bodily;sexual,surge-ai:severe
 en,shitfacefucker,fuck,severe,rated,bodily;sexual,surge-ai:severe
 en,shitfck,shit,strong,rated,bodily;sexual,surge-ai:strong
 en,shitfk,shit,strong,rated,bodily;sexual,surge-ai:strong
+en,shitfluencer,shitfluencer,strong,rated,insult,override
 en,shitfreak,shit,strong,rated,bodily,surge-ai:strong
 en,shitfuck,fuck,strong,rated,bodily;sexual,surge-ai:strong
 en,shitfucker,fuck,strong,rated,bodily;sexual,surge-ai:strong
@@ -2211,6 +2250,7 @@ en,shitfuckmotherfucker,motherfucker,severe,rated,bodily;insult;sexual,surge-ai:
 en,shitfucks,fuck,strong,rated,sexual,surge-ai:strong
 en,shitfudgefucker,fuck,severe,rated,bodily;insult,surge-ai:severe
 en,shitfvck,shit,strong,rated,bodily;insult;sexual,surge-ai:strong
+en,shitgibbon,shitgibbon,strong,rated,animal;insult,override
 en,shithead,shit,strong,rated,bodily;general,surge-ai:strong;dsojevic:strong*
 en,shitheadfucker,fuck,severe,rated,sexual,surge-ai:severe
 en,shitheadfuckface,fuck,strong,rated,bodily;insult;sexual,surge-ai:strong
@@ -2220,6 +2260,7 @@ en,shits,shit,mild,rated,bodily,surge-ai:mild
 en,shitsdick,shit,strong,rated,bodily;sexual,surge-ai:strong
 en,shitsfuck,fuck,strong,rated,bodily;sexual,surge-ai:strong
 en,shitsful,shit,mild,rated,bodily,surge-ai:mild
+en,shitstock,shitstock,strong,rated,general,override
 en,shittastic,shit,mild,rated,bodily,surge-ai:mild
 en,shittasticfuck,fuck,strong,rated,bodily,surge-ai:strong
 en,shitte,shit,mild,rated,bodily,surge-ai:mild
@@ -2240,6 +2281,7 @@ en,shittyfuckface,fuck,strong,rated,bodily;insult;sexual,surge-ai:strong
 en,shittyful,shit,strong,rated,bodily,surge-ai:strong
 en,shlong,shlong,mild,rated,sexual,surge-ai:mild;dsojevic:strong*
 en,shmale,shemale,mild,rated,orientation,surge-ai:mild
+en,shoot a rope,shoot a rope,severe,rated,sexual,override
 en,shota,shota,severe,rated,sexual,dsojevic:severe;ldnoobw
 en,shrimping,shrimping,strong,default,sexual,dsojevic:strong*;ldnoobw
 en,shtfuk,shit,strong,rated,bodily;insult,surge-ai:strong
@@ -2296,6 +2338,7 @@ en,sons of bitches,bitch,strong,rated,insult;orientation,surge-ai:strong
 en,sons-of-bitches,bitch,mild,rated,insult;orientation,surge-ai:mild
 en,sonz of bitchez,bitch,strong,rated,insult;orientation,surge-ai:strong
 en,soppy bollucks,bollocks,strong,rated,sexual,surge-ai:strong
+en,spaff,spaff,severe,rated,sexual,override
 en,spastic,spastic,mild,rated,general,dsojevic:mild;ldnoobw
 en,spearchucker,spearchucker,strong,default,slur,dsojevic:strong*
 en,sperm,sperm,mild,rated,bodily,surge-ai:mild
@@ -2309,6 +2352,7 @@ en,spicshit,spic,severe,rated,bodily;slur,surge-ai:severe
 en,spicy gringo,spicy-gringo,strong,default,sexual,dsojevic:strong*
 en,spig,spic,severe,rated,slur,surge-ai:severe
 en,spik,spic,severe,rated,slur,surge-ai:severe
+en,spiritually israeli,spiritually israeli,severe,rated,insult;slur,override
 en,spix,spic,severe,rated,slur,surge-ai:severe
 en,splooge,splooge,strong,default,sexual,dsojevic:strong*;ldnoobw
 en,splooge moose,splooge,strong,default,sexual,dsojevic:strong*;ldnoobw
@@ -2336,10 +2380,12 @@ en,suck my dick,dick,strong,rated,sexual,surge-ai:strong
 en,suck off,suck,strong,rated,sexual,surge-ai:strong
 en,sucks,sucks,,none,,ldnoobw
 en,suicide girls,suicide girls,,none,,ldnoobw
+en,suka,suka,strong,rated,insult,override
 en,sultry women,sultry women,,none,,ldnoobw
 en,sum of a bitch,bitch,mild,rated,insult;orientation,surge-ai:mild
 en,sumbitch,bitch,strong,rated,orientation,surge-ai:strong
 en,svastika,swastika,mild,rated,slur,dsojevic:mild
+en,swamp ass,swamp ass,strong,rated,bodily,override
 en,swamp guinea,swamp-guinea,strong,default,slur,dsojevic:strong*
 en,swamp-guinea,swamp-guinea,strong,default,slur,dsojevic:strong*
 en,swastika,swastika,mild,rated,slur,dsojevic:mild;ldnoobw
@@ -2362,9 +2408,11 @@ en,tea bagged,tea-bagging,strong,default,sexual,dsojevic:strong*
 en,tea bagging,tea-bagging,strong,default,sexual,dsojevic:strong*;ldnoobw
 en,tea-bagged,tea-bagging,strong,default,sexual,dsojevic:strong*
 en,tea-bagging,tea-bagging,strong,default,sexual,dsojevic:strong*
+en,tentadick,tentadick,severe,rated,sexual,override
 en,tgirl,t-girl,strong,default,orientation,dsojevic:strong*
 en,thanatophile,thanatophilia,strong,default,sexual,dsojevic:strong*
 en,thanatophilia,thanatophilia,strong,default,sexual,dsojevic:strong*
+en,the hell out of,the hell out of,mild,rated,general;religious,override
 en,threesome,threesome,strong,default,sexual,dsojevic:strong*;ldnoobw
 en,throat yogurt,throat yogurt,strong,rated,bodily,surge-ai:strong
 en,throater,throater,strong,rated,sexual,surge-ai:strong
@@ -2413,10 +2461,12 @@ en,traumatophile,traumatophilia,strong,default,sexual,dsojevic:strong*
 en,traumatophilia,traumatophilia,strong,default,sexual,dsojevic:strong*
 en,tribadism,tribbing,strong,default,sexual,dsojevic:strong*;ldnoobw
 en,tribbing,tribbing,strong,default,sexual,dsojevic:strong*
+en,troon out,troon out,severe,rated,insult;slur,override
 en,trouser snake,trouser snake,mild,rated,sexual,surge-ai:mild
 en,trousersnake,trousersnake,mild,rated,sexual,surge-ai:mild
 en,tub girl,tubgirl,severe,rated,shock,dsojevic:severe;ldnoobw
 en,tubgirl,tubgirl,severe,rated,shock,dsojevic:severe;ldnoobw
+en,turd,turd,mild,rated,bodily;insult,override
 en,turdcutter,turd,strong,rated,bodily;insult,surge-ai:strong
 en,turdhead,turd,strong,rated,bodily,surge-ai:strong
 en,tushy,tushy,,none,,ldnoobw
@@ -2434,12 +2484,14 @@ en,twink,twink,mild,rated,orientation,surge-ai:mild;dsojevic:strong*;ldnoobw
 en,twinkie,twinkie,,none,,ldnoobw
 en,two girls one cup,2girls1cup,severe,rated,shock,dsojevic:severe;ldnoobw
 en,undressing,undressing,,none,,ldnoobw
+en,unfuckable,unfuckable,severe,rated,insult;sexual,override
 en,upskirt,upskirt,,none,,ldnoobw
 en,upskirts,upskirt,mild,rated,sexual,surge-ai:mild
 en,urethra play,urethra-play,strong,default,sexual,dsojevic:strong*;ldnoobw
 en,urophile,urophilia,strong,default,sexual,dsojevic:strong*
 en,urophilia,urophilia,strong,default,sexual,dsojevic:strong*;ldnoobw
 en,useless fucker,fuck,severe,rated,insult;sexual,surge-ai:severe
+en,vacation dick,vacation dick,severe,rated,sexual,override
 en,vag,vagina,mild,rated,sexual,surge-ai:mild
 en,vagina,vagina,mild,rated,sexual,dsojevic:mild;ldnoobw
 en,vajayjay,vagina,mild,rated,sexual,surge-ai:mild
@@ -2503,6 +2555,7 @@ en,wigger,nigger,severe,rated,slur,surge-ai:severe;dsojevic:mild
 en,wiitwd,wiitwd,strong,default,sexual,dsojevic:strong*
 en,willy-whacker,willy-whacker,strong,rated,sexual,surge-ai:strong
 en,window licker,window licker,strong,rated,disability,surge-ai:strong
+en,wipe one's ass with,wipe one's ass with,strong,rated,bodily;insult,override
 en,wise ass,ass,mild,rated,insult;sexual,surge-ai:mild
 en,wnker,wank,mild,rated,insult;sexual,surge-ai:mild
 en,wog,wog,mild,rated,slur,dsojevic:mild
@@ -2525,6 +2578,7 @@ en,yaoi,yaoi,,none,,ldnoobw
 en,yellow shower,golden-shower,strong,default,sexual,dsojevic:strong*
 en,yellow showers,golden-shower,strong,default,sexual,dsojevic:strong*;ldnoobw
 en,yiffy,yiffy,,none,,ldnoobw
+en,ziocunt,ziocunt,severe,rated,insult;political,override
 en,zip in the wire,zipperhead,mild,rated,slur,surge-ai:mild
 en,zipper head,zipperhead,strong,default,slur,dsojevic:strong*
 en,zipper-head,zipperhead,strong,default,slur,dsojevic:strong*
@@ -2535,6 +2589,7 @@ en,zippocat,zippocat,severe,rated,shock,dsojevic:severe
 en,zoophile,zoophilia,strong,default,sexual,dsojevic:strong*
 en,zoophilia,zoophilia,strong,default,sexual,dsojevic:strong*;ldnoobw
 en,🖕,🖕,,none,,ldnoobw
+en,🚂🦵,🚂🦵,severe,rated,insult;slur,override
 eo,bugren,bugren,,none,,ldnoobw
 eo,bugri,bugri,,none,,ldnoobw
 eo,bugru,bugru,,none,,ldnoobw
@@ -2595,6 +2650,7 @@ es,gilipichis,gilipichis,,none,,ldnoobw
 es,gilipollas,gilipollas,,none,,ldnoobw
 es,hacer una paja,hacer una paja,,none,,ldnoobw
 es,haciendo el amor,haciendo el amor,,none,,ldnoobw
+es,hasta los cojones,hasta los cojones,strong,rated,bodily;general,override
 es,heroína,heroína,,none,,ldnoobw
 es,hija de puta,hija de puta,,none,,ldnoobw
 es,hijaputa,hijaputa,,none,,ldnoobw
@@ -3907,6 +3963,7 @@ pt,foda,foda,,none,,ldnoobw
 pt,foda-se,foda-se,,none,,ldnoobw
 pt,foder,foder,,none,,ldnoobw
 pt,frango assado,frango assado,,none,,ldnoobw
+pt,goyslop,goyslop,severe,rated,religious,override
 pt,gozar,gozar,,none,,ldnoobw
 pt,grelho,grelho,,none,,ldnoobw
 pt,heroína,heroína,,none,,ldnoobw
@@ -4039,6 +4096,7 @@ ru,измудохать,измудохать,,none,,ldnoobw
 ru,каждый дрочит как он хочет,каждый дрочит как он хочет,,none,,ldnoobw
 ru,как два пальца обоссать,как два пальца обоссать,,none,,ldnoobw
 ru,какая разница,какая разница,,none,,ldnoobw
+ru,калба,калба,severe,rated,slur,override
 ru,курите мою трубку,курите мою трубку,,none,,ldnoobw
 ru,лысого в кулаке гонять,лысого в кулаке гонять,,none,,ldnoobw
 ru,малофья,малофья,,none,,ldnoobw
@@ -4185,6 +4243,10 @@ tr,amcığı,amcığı,,none,,ldnoobw
 tr,amcığın,amcığın,,none,,ldnoobw
 tr,amlar,amlar,,none,,ldnoobw
 tr,amı,amı,,none,,ldnoobw
+tr,amına koduğum,amına koduğum,severe,rated,insult;sexual,override
+tr,amına koduğumun,amına koduğumun,severe,rated,general;insult,override
+tr,anasını siktiğim,anasını siktiğim,severe,rated,insult;sexual,override
+tr,anasını siktiğimin,anasını siktiğimin,severe,rated,general;insult,override
 tr,göt,göt,,none,,ldnoobw
 tr,göte,göte,,none,,ldnoobw
 tr,götler,götler,,none,,ldnoobw
@@ -4221,6 +4283,7 @@ tr,kaltaktan,kaltaktan,,none,,ldnoobw
 tr,kaltağa,kaltağa,,none,,ldnoobw
 tr,kaltağı,kaltağı,,none,,ldnoobw
 tr,kaltağın,kaltağın,,none,,ldnoobw
+tr,lanet olsun,lanet olsun,strong,rated,general;religious,override
 tr,orospu,orospu,,none,,ldnoobw
 tr,orospuda,orospuda,,none,,ldnoobw
 tr,orospudan,orospudan,,none,,ldnoobw
@@ -4275,6 +4338,10 @@ tr,sikte,sikte,,none,,ldnoobw
 tr,sikten,sikten,,none,,ldnoobw
 tr,siktir,siktir,,none,,ldnoobw
 tr,siktirir siktirmez,siktirir siktirmez,,none,,ldnoobw
+tr,siktiğim,siktiğim,strong,rated,general;insult,override
+tr,siktiğimin,siktiğimin,strong,rated,general,override
+tr,soktuğum,soktuğum,strong,rated,general;insult,override
+tr,soktuğumun,soktuğumun,strong,rated,general,override
 tr,sıçmak,sıçmak,,none,,ldnoobw
 tr,taşak,taşak,,none,,ldnoobw
 tr,taşaklar,taşaklar,,none,,ldnoobw
@@ -4509,6 +4576,7 @@ zh,操妳祖宗,操妳祖宗,,none,,ldnoobw
 zh,操机掰,操机掰,,none,,ldnoobw
 zh,操比,操比,,none,,ldnoobw
 zh,操逼,操逼,,none,,ldnoobw
+zh,支語,支語,severe,rated,slur,override
 zh,放荡,放荡,,none,,ldnoobw
 zh,日他娘,日他娘,,none,,ldnoobw
 zh,日你,日你,,none,,ldnoobw
